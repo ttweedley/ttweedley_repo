@@ -15,7 +15,7 @@ Mature student tackling Cyber Security at Leeds Beckett. I already survived one 
 * Smart home setup: Automated blinds, audio and home controls tied into a wall-mounted Tablet dashboard, lighting system, audio system, home assistant system.
 
 ## Up next
-* Building a custom PC for local LLM inference and connecting a self-hosted voice assistant to my home audio setup over VPN.
+* Building a custom PC for a local LLM and connecting a self-hosted voice assistant to my home audio setup over VPN.
 
 ## AI use
 * Gemini: Sorting out Git and VS Code errors, general help, shortening lecture transcripts, and helped with answers in some early notebooks (redone by me).
